@@ -6,8 +6,10 @@ A static website with no dependencies. Node 20 or later builds it into `dist/`, 
 npm start          # build, then serve at http://localhost:4173
 npm test           # build, then check SEO, links, headings, contrast and prices
 npm run build      # build into dist/
-npm run preview    # build into preview/ with relative links, to open from a folder
+npm run preview    # build into preview/, to open without a server
 ```
+
+Upload the contents of `dist/` to a domain, a subdomain or a subfolder. Links are relative, so all three work. The exception is `404.html`, which uses links from the domain root because a server can show it at any address.
 
 ## Before launch
 

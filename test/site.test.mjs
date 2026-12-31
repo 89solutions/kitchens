@@ -25,7 +25,10 @@ for (const [path, h] of Object.entries(html)) test(`page ${path}`, () => {
   levels.reduce((a, b) => { assert.ok(b <= a + 1, `heading jumps h${a} to h${b}`); return b; }, 0);
   all(h, /(<img[^>]*>)/g).forEach((i) => assert.match(i, /alt=".*width="\d+" height="\d+"/));
   const ids = all(h, / id="([^"]*)"/g); assert.equal(new Set(ids).size, ids.length, 'duplicate id: ' + ids.filter((x, i) => ids.indexOf(x) !== i));
-  for (const l of all(h, /(?:href|src)="(\/[^"#]*)/g)) assert.ok(existsSync(file(l)), 'broken link ' + l);
+  for (const l of all(h, /(?:href|src)="(?![a-z]+:|#)([^"#]+)/g)) {
+    if (path !== '/404.html') assert.ok(!l.startsWith('/'), 'not relative: ' + l);
+    assert.ok(existsSync(file(new URL(l, 'http://x' + path).pathname)), 'broken link ' + l);
+  }
   const graph = JSON.parse(all(h, /ld\+json">(.*?)<\/script>/gs)[0])['@graph'];
   assert.ok(graph.some((x) => x['@type'] === 'HomeAndConstructionBusiness' && x.name && x.address));
   if (!cfg.launched) assert.match(h, /name="robots" content="noindex/);
