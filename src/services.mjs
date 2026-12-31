@@ -1,0 +1,108 @@
+import cfg from '../site.config.mjs';
+const T = cfg.town, C = cfg.county;
+export default [
+  {
+    path: '/kitchens/', name: 'New kitchens', crumb: 'Kitchens', img: 'kitchen-cobalt', alt: 'Illustration of a cobalt blue shaker kitchen with an island and brass handles',
+    title: `New Kitchens in ${T}, ${C}`, h1: `New kitchens in ${T}, supplied and fitted`,
+    desc: `New kitchens designed, supplied and fitted in ${T} and ${C}. See what's included, how long it takes and what a new kitchen costs.`,
+    intro: 'One team takes the job from measuring up to the last handle: units, worktops, plumbing, electrics, tiling and flooring. You deal with us, not with five separate trades.',
+    inc: [
+      ['Measure and plan', 'We measure at your home, check where the pipes, cables and outside walls are, and draw a layout around how you cook.'],
+      ['Units and doors', 'Shaker, slab or handleless, in a painted or wrapped finish. Drawers instead of cupboards wherever they earn their place.'],
+      ['Worktops', 'Laminate, solid wood or quartz, with the joints planned so they fall away from the sink.'],
+      ['Plumbing, gas and electrics', 'New positions for sinks, cookers and sockets. Gas work is always done by a Gas Safe registered engineer.'],
+      ['Tiling, flooring and decorating', 'The finishing trades are part of the job, so nobody leaves you with bare plaster.'],
+      ['Old kitchen removed', 'Units, worktops, tiles and packaging are taken away.'],
+    ],
+    choose: ['What makes a kitchen easy to work in', [
+      ['Leave room to pass', 'Aim for about a metre between facing units, and more if two people cook together.'],
+      ['Keep the big three close', 'Sink, hob and fridge should be a few steps apart, with worktop between each pair.'],
+      ['Give the hob some elbow room', 'Leave worktop on both sides, so pan handles never overhang a walkway.'],
+      ['Plan sockets early', 'Count your appliances now. Adding a socket after tiling costs far more than adding it before.'],
+    ]],
+    faq: [
+      ['How long does a new kitchen take to fit?', 'Allow about two working weeks for a medium kitchen of around 12 units. Quartz worktops add time, because they are measured once the units are in and then made off site.'],
+      ['Will I be without a kitchen while you work?', 'You will be without a sink for about a week and a cooker for a little longer. Most people move a kettle, microwave and fridge into another room.'],
+      ['Can you use a kitchen I have already bought?', '<a href="/kitchen-fitting/">Yes, we fit kitchens you supply</a>. Send us the plan and delivery list before the units arrive, so anything missing is found early.'],
+      ['Do I need planning permission for a new kitchen?', 'Not normally for a refit inside the existing room. Some work does need building regulations approval, which our <a href="/guides/building-regulations/">building regulations guide</a> explains.'],
+    ], rel: ['/kitchen-fitting/', '/cost-calculator/', '/guides/kitchen-cost/'],
+  },
+  {
+    path: '/kitchen-fitting/', name: 'Kitchen fitting only', crumb: 'Kitchen fitting', parent: ['/kitchens/', 'Kitchens'], img: 'kitchen-bottle', alt: 'Illustration of a bottle green kitchen with an oak worktop',
+    title: `Kitchen Fitters in ${T}, ${C}`, h1: `Kitchen fitters in ${T} for a kitchen you have bought`,
+    desc: `Bought your own kitchen? Our kitchen fitters in ${T} and ${C} install units from any supplier, with plumbing, electrics and tiling arranged.`,
+    intro: 'Bought from a DIY store, a trade counter or online? We fit it. We check the plan and the delivery first, then install the units, worktops, sink and appliances.',
+    inc: [
+      ['Plan check', 'We compare your supplier’s plan with the real room before anything is cut.'],
+      ['Delivery check', 'We count units, panels, hinges and handles against the order, so replacements are on their way before we start.'],
+      ['Assembly and fitting', 'Flat-pack or ready-built, set level and fixed properly, with fillers and end panels scribed to the wall.'],
+      ['Worktops', 'Cut, joined and sealed on site, or measured for a stone supplier to make.'],
+      ['Connections', 'Sink, dishwasher, oven, hob and extractor connected and tested.'],
+      ['Removal', 'We can take out the old kitchen, or start from an empty room if you prefer to clear it yourself.'],
+    ],
+    choose: ['What to have ready before we start', [
+      ['The final plan', 'With measurements, appliance models and the order number.'],
+      ['Every box indoors', 'Stored flat in a dry room. Ask the supplier to replace damaged panels straight away.'],
+      ['Appliances on site', 'We cut housings to the real appliance, not to the brochure.'],
+      ['Somewhere to park', 'And space for a skip if we are removing the old kitchen.'],
+    ]],
+    faq: [
+      ['Do you fit flat-pack kitchens?', 'Yes. Assembly adds time compared with ready-built units, so tell us which you have when you ask for a quote.'],
+      ['How much does kitchen fitting cost?', 'It depends mostly on the number of units. The <a href="/cost-calculator/">cost calculator</a> has a fit-only option that gives you a guide range.'],
+      ['What if parts are missing or damaged?', 'We tell you the same day, with the part numbers you need to give your supplier. We carry on with the units that do not depend on them.'],
+      ['Can you change the plumbing and electrics too?', 'Yes. Tell us if the sink, cooker or sockets are moving, because that work happens before the units go in.'],
+    ], rel: ['/kitchens/', '/how-it-works/', '/guides/building-regulations/'],
+  },
+  {
+    path: '/bathrooms/', name: 'New bathrooms', crumb: 'Bathrooms', img: 'bathroom-clay', alt: 'Illustration of a bathroom with a clay coloured freestanding bath, matching vanity unit and round mirror',
+    title: `Bathroom Fitters in ${T}, ${C}`, h1: `Bathroom fitters in ${T}`,
+    desc: `Bathroom fitters in ${T} and ${C}. Full bathroom and en suite installation, with plumbing, tiling and electrics handled by one team.`,
+    intro: 'Family bathrooms, en suites and downstairs toilets, taken back to the walls and rebuilt. We handle the plumbing, waterproofing, tiling and electrics, so one team answers for all of it.',
+    inc: [
+      ['Measure and layout', 'We find the soil pipe, check the water pressure and work out what fits before you choose a suite.'],
+      ['Strip out', 'The old suite, tiles and flooring are removed and taken away.'],
+      ['Plumbing', 'New hot, cold and waste pipes to the new positions, tested before the walls are closed.'],
+      ['Waterproofing and tiling', 'Wet areas are sealed behind the tiles, because grout alone is not waterproof.'],
+      ['Lighting and ventilation', 'A fan that suits the size of the room, and lights rated for where they are fitted.'],
+      ['Suite and finishing', 'Bath, shower, basin, toilet, screens, mirrors and rails fitted and sealed.'],
+    ],
+    choose: ['Getting more out of a small bathroom', [
+      ['Leave the toilet where it is', 'Moving the soil pipe is often the most expensive change in the room.'],
+      ['Lift things off the floor', 'A wall-hung basin or toilet shows more floor and makes the room feel larger.'],
+      ['Turn the door round', 'A door that opens outwards or slides can free the space for a bigger shower.'],
+      ['Use the wall depth', 'A recessed niche or mirror cabinet adds storage without taking any room.'],
+    ]],
+    faq: [
+      ['How long does a new bathroom take?', 'Allow about seven to ten working days for a full refit. Wet rooms and rooms where the layout changes take longer.'],
+      ['Can I use the toilet while you work?', 'Not for most of the first week. If it is the only one in the house, tell us when you ask for a quote so we can plan around it.'],
+      ['Can I supply my own suite and tiles?', 'Yes. Send us the product links before you order, so we can check they suit your pipework and water pressure.'],
+      ['Should I choose a bath or a shower?', 'If you have room for only one, think about who uses it now and who will in ten years. Our guide compares a <a href="/guides/bath-shower-or-wet-room/">bath, shower and wet room</a>.'],
+    ], rel: ['/wet-rooms/', '/cost-calculator/', '/guides/bath-shower-or-wet-room/'],
+  },
+  {
+    path: '/wet-rooms/', name: 'Wet rooms and showers', crumb: 'Wet rooms', parent: ['/bathrooms/', 'Bathrooms'], img: 'wetroom-graphite', alt: 'Illustration of a walk-in shower with a glass screen and aqua tiles',
+    title: `Wet Rooms & Walk-in Showers in ${T}`, h1: `Wet rooms and <span class="nb">walk-in</span> showers in ${T}`,
+    desc: `Wet room and walk-in shower installation in ${T} and ${C}. Level access, full waterproofing and drainage planned from the start.`,
+    intro: 'A level floor, no step to climb over and nothing awkward to clean behind. A wet room depends on what you cannot see, so we plan the falls, drain and waterproofing before anyone talks about tiles.',
+    inc: [
+      ['Floor survey', 'We check the joists or slab, and how far the floor can drop towards the drain.'],
+      ['Drain and falls', 'The floor is shaped so that water runs to the drain and does not reach the door.'],
+      ['Full tanking', 'The floor and wet walls are sealed with a waterproof membrane before tiling.'],
+      ['Slip-resistant floors', 'Tiles or safety vinyl chosen for grip with bare, wet feet.'],
+      ['Screens and seats', 'Fixed glass, half-height screens, fold-down seats and grab rails.'],
+      ['Shower and controls', 'Controls placed where you can turn the water on without standing under it.'],
+    ],
+    choose: ['Planning for easier access', [
+      ['Go level at the door too', 'A flat shower is less use if there is still a lip at the doorway.'],
+      ['Strengthen walls now', 'Extra boarding behind the tiles lets you add grab rails later without retiling.'],
+      ['Leave turning space', 'Tell us about any walking frame or wheelchair, so we can plan the layout around it.'],
+      ['Ask about grants', `If someone in the home is disabled, <a href="https://www.gov.uk/disabled-facilities-grants">a Disabled Facilities Grant</a> may help with the cost. Apply before work starts.`],
+    ]],
+    faq: [
+      ['Can you put a wet room upstairs?', 'Usually, yes. The drain has to fit within the floor depth, so we check the joists first. Where it cannot, a very low shower tray gives almost the same result.'],
+      ['What is the difference between a wet room and a walk-in shower?', 'In a wet room the whole floor is waterproofed and drains. A walk-in shower uses a low tray with a screen and leaves the rest of the floor as normal.'],
+      ['Will a wet room leak?', 'Not if the waterproofing is right. It has to be continuous across the floor, up the wet walls and around the drain, and it goes in before any tile.'],
+      ['Should I keep a bath somewhere?', 'If this is your only bathroom and families are likely to buy your home, keeping one bath is the safer choice.'],
+    ], rel: ['/bathrooms/', '/guides/bath-shower-or-wet-room/', '/cost-calculator/'],
+  },
+];
